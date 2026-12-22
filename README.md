@@ -39,3 +39,5 @@ Python (Jupyter / Google Colab), pandas, data visualization.
 ## My Contribution
 
 This was a collaborative group project. My direct contribution included the Phase 3 plots and interpretations; I also contributed to the shared coding, analysis, and reporting across the project.
+
+Final model performance: Accuracy 86.03%, Precision 74.54%, Recall 46.52%. The lower recall is a known limitation.
